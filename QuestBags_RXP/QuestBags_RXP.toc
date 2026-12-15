@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: |cffcc3333Quest Bags|r - big quest bags for RestedXP (Horde)
+## Notes: RestedXP guides for every quest that rewards a bag with more than 16 slots in WoW Forever (Hyjal Postal Satchel, Supply Bag), plus the 16-slot Demon Hide Sack as a bonus. Menu: Quest Bags > guide. Each guide starts at the first quest giver and includes all prerequisite quests.
+## Author: adminmh-git
+## Version: 1.0.0
+## Dependencies: RXPGuides
+
+Init.lua
+Guides.lua
